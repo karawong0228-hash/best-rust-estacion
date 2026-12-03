@@ -157,4 +157,4 @@ administrador, y faltar el runtime de Visual C++.
 
 ---
 
-*Rust · Actualizado 2026-12-01 · Compartido bajo licencia MIT*
+*Rust · Actualizado 2026-12-03 · Compartido bajo licencia MIT*
